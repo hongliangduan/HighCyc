@@ -31,7 +31,7 @@ HighCyc is also available online at http://highcyc.com:222, with no installation
 ```bash
 python -m highcyc dapt \
   --csv-path ./Datasets/Macrocycle-DB.csv \
-  --model-path aaronfeller/peptideclm-2-hybrid-large \
+  --model-path aaronfeller/peptideclm-2-mlm-large \
   --output-dir outputs/dapt
 ```
 
