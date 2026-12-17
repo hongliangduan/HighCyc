@@ -23,6 +23,8 @@ conda create -n HighCyc python=3.11 -y
 conda activate HighCyc
 cd HighCyc
 python -m pip install -r requirements.txt
+
+HighCyc is also available online at [http://highcyc.com:222](http://highcyc.com:222), with no installation required.
 ```
 
 ## Domain-adaptive pretraining (DAPT)
